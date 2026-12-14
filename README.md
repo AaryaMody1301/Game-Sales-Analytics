@@ -1,6 +1,8 @@
-# Video Game Sales Dashboard
+# Game Sales Analytics
 
-[![Python Application](https://github.com/AaryaMody1301/Video-Game-Sales-Dashboard/actions/workflows/python-app.yml/badge.svg)](https://github.com/AaryaMody1301/Video-Game-Sales-Dashboard/actions/workflows/python-app.yml)
+[Explore the interactive sales dashboard](https://aaryamody.app/projects/video-game-sales-dashboard/#demo) · [Read the case study](https://aaryamody.app/projects/video-game-sales-dashboard/)
+
+[![Python Application](https://github.com/AaryaMody1301/Game-Sales-Analytics/actions/workflows/python-app.yml/badge.svg)](https://github.com/AaryaMody1301/Game-Sales-Analytics/actions/workflows/python-app.yml)
 
 An interactive Dash application for exploring reported video game sales across platforms, publishers, genres, regions, release periods, and critic scores. The project combines a cleaned 64K-game source dataset with interactive visual analysis, comparison tools, export workflows, and exploratory forecasting.
 
@@ -30,8 +32,8 @@ An interactive Dash application for exploring reported video game sales across p
 ## Quick Start
 
 ```bash
-git clone https://github.com/AaryaMody1301/Video-Game-Sales-Dashboard.git
-cd Video-Game-Sales-Dashboard
+git clone https://github.com/AaryaMody1301/Game-Sales-Analytics.git
+cd Game-Sales-Analytics
 python -m venv .venv
 ```
 
